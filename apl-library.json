@@ -1,0 +1,20 @@
+{
+  "name": "bd_sig_filter",
+  "package": "bd_sig_filter",
+  "version": "1.0.0",
+  "title": "مكتبة bd_sig_filter — مكتبة bd_sig_filter للغة APL للغة APL",
+  "description": "مكتبة bd_sig_filter للغة APL. كلمات عربية للغة APL تلف حزمة bd_sig_filter.",
+  "entry": "bd_sig_filter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bd_sig_filter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bd_sig_filter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bd_sig_filter"
+}
