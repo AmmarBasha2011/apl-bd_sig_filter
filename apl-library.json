@@ -3,7 +3,7 @@
  "package": "bd_sig_filter",
  "version": "1.0.0",
  "title": "مكتبة bd_sig_filter للغة APL",
- "description": "مكتبة bd_sig_filter للغة APL. كلمات عربية للغة APL تلف حزمة bd_sig_filter.",
+ "description": "ترشيح مكوّنات فحص التوقيعات بأسماء عربية: معالجة قوائم المكوّنات والأرشيفات.",
  "entry": "bd_sig_filter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
