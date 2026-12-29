@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bd_sig_filter للغة APL
 
 مكتبة bd_sig_filter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bd_sig_filter`.
